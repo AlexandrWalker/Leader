@@ -9,6 +9,53 @@
     // min-height: auto;
   }
 
+  &-page {
+
+    .services {
+      padding: 0 0 6rem;
+    }
+
+    .breadcrumbs {
+      padding: 2rem 0;
+
+      position: relative;
+
+      @include md {
+        padding: 1rem 0;
+      }
+
+      &::before {
+        content: "";
+        width: 100vw;
+        height: 100%;
+        background-color: var(--page-bg);
+
+        position: absolute;
+        top: 0;
+        left: calc(var(--container-padding) * -1);
+        z-index: 1;
+      }
+
+      ul {
+        position: relative;
+        z-index: 2;
+      }
+    }
+
+    .page {
+
+      &__title {
+
+        * {
+
+          &::before {
+            display: none;
+          }
+        }
+      }
+    }
+  }
+
   .general__head-title {
 
     @include md {
