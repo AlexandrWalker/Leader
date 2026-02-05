@@ -336,6 +336,7 @@
       width: fit-content;
       margin-bottom: 2rem;
       transition: all 0.8s ease;
+      pointer-events: none;
 
       @include md {
         display: flex;
@@ -377,6 +378,7 @@
 
       .accordion-active & {
         color: var(--white);
+        pointer-events: all;
 
         @include md {
           // color: var(--black);
