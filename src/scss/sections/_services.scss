@@ -332,6 +332,8 @@
     }
 
     &-title {
+      display: block;
+      width: fit-content;
       margin-bottom: 2rem;
       transition: all 0.8s ease;
 
@@ -340,7 +342,18 @@
         align-items: center;
         margin-bottom: 0;
         transition: all 0.5s ease;
-        width: calc(100% - 4rem);
+        max-width: calc(100% - 4rem);
+      }
+
+      &:hover {
+
+        @include domd {
+          color: var(--accent);
+
+          .accordion-active & {
+            color: var(--accent);
+          }
+        }
       }
 
       span {
