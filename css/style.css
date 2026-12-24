@@ -2604,15 +2604,14 @@ h6 span {
 }
 
 .footer__bottom a {
-  width: auto;
-  height: 2rem;
-}
-
-.footer__bottom a img {
-  width: auto;
-  height: 100%;
-  -o-object-fit: cover;
-  object-fit: cover;
+  padding-bottom: 0.2rem;
+  background-image: -webkit-gradient(linear, left bottom, left top, color-stop(0.1rem, transparent), color-stop(0, currentColor), color-stop(0.24rem, currentColor), color-stop(0, transparent), to(transparent));
+  background-image: linear-gradient(0deg, transparent 0.1rem, currentColor 0, currentColor 0.24rem, transparent 0, transparent 100%);
+  background-size: 0;
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
+  background-position: left;
+  background-repeat: no-repeat;
 }
 
 /* Стили для подвала внутренних страниц */
@@ -6502,6 +6501,10 @@ h6 span {
     fill: var(--white);
   }
 
+  .footer__bottom a:hover {
+    background-size: 100%;
+  }
+
   html.video-show .about__video-content {
     opacity: 0;
   }
@@ -7149,6 +7152,10 @@ h6 span {
     padding: 5rem 0 4rem;
   }
 
+  .footer__bottom a {
+    font-size: 1.4rem;
+  }
+
   .footer__menu .burger-menu__title {
     display: block;
   }
@@ -7193,8 +7200,7 @@ h6 span {
   }
 
   .footer-inner .footer__bottom {
-    border-top: unset;
-    padding: 0 0 2rem 0;
+    padding: 5rem 0 2rem 0;
   }
 
   .footer-inner .footer__body {
@@ -8808,15 +8814,34 @@ h6 span {
   }
 
   .footer__bottom {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-pack: start;
+    -ms-flex-pack: start;
+    justify-content: flex-start;
+    -webkit-box-align: start;
+    -ms-flex-align: start;
+    align-items: flex-start;
+    gap: 0.4rem;
     padding: 0.6rem 0 0.7rem;
   }
 
+  .footer__bottom p {
+    font-size: 1.2rem;
+  }
+
   .footer__bottom a {
-    height: 1.25rem;
+    font-size: 1.2rem;
+  }
+
+  .footer-inner .footer__bottom {
+    padding: 0.8rem 0 2rem 0;
   }
 
   .footer-inner .footer__body {
-    padding-bottom: 4rem;
+    padding-bottom: 1.4rem;
   }
 
   .footer-inner .burger-menu__inner {
